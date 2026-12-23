@@ -1,8 +1,8 @@
 # Hi, I'm Swayam Maheshwari
 
-CSE undergrad at JSS Academy of Technical Education, Noida — building toward backend engineering roles by shipping systems the way production teams do: unit-tested, containerized, and CI-backed. I also work in applied ML, and co-authored a published research paper (May 2026) on fraud detection using Graph Attention Networks — which I'm now rebuilding from scratch, commit by commit, as my flagship project.
+CSE undergrad at JSS Academy of Technical Education, Noida — building toward backend engineering roles by shipping systems the way production teams do: unit-tested, containerized, and CI-backed. I also work in applied ML: my final-year project was fraud detection using Graph Attention Networks, which I'm now rebuilding from scratch, commit by commit, as my flagship project.
 
-🔭 **Currently building:** [FraudGuard](https://github.com/Swayam020/fraudguard) — a phased, from-scratch rebuild of my paper's fraud-detection system, with a hash-verified deterministic data pipeline, architecture decision records, and CI on every push.
+🔭 **Currently building:** [FraudGuard](https://github.com/Swayam020/fraudguard) — a phased, from-scratch rebuild of my final-year fraud-detection project, with a hash-verified deterministic data pipeline, architecture decision records, and CI on every push.
 
 ---
 
@@ -10,7 +10,7 @@ CSE undergrad at JSS Academy of Technical Education, Noida — building toward b
 
 | Project | What it is | Stack | Highlights |
 |---|---|---|---|
-| **[FraudGuard](https://github.com/Swayam020/fraudguard)** | Real-time fraud detection API using Graph Attention Networks | Python · PyTorch Geometric · FastAPI · MongoDB · Docker | Rebuild of my published paper · deterministic pipeline · 14 unit tests · CI |
+| **[FraudGuard](https://github.com/Swayam020/fraudguard)** | Real-time fraud detection API using Graph Attention Networks | Python · PyTorch Geometric · FastAPI · MongoDB · Docker | Rebuild of my final-year project · deterministic pipeline · 14 unit tests · CI |
 | **[AuthCore](https://github.com/Swayam020/authcore)** | Standalone JWT authentication microservice | Java · Spring Boot · Redis · MySQL | Token issuance, refresh & revocation as a drop-in service |
 | **[SentinelAPI](https://github.com/Swayam020/sentinelapi)** | Anomaly Detection as a Service | Python · FastAPI · Isolation Forest · Redis | ML inference behind a clean REST interface |
 
