@@ -1,67 +1,29 @@
 # Hi, I'm Swayam Maheshwari
 
-CSE undergrad at JSS Academy of Technical Education, Noida — building toward backend engineering roles by shipping systems the way production teams do: unit-tested, containerized, and CI-backed. I also work in applied ML: my final-year project was fraud detection using Graph Attention Networks, which I'm now rebuilding from scratch, commit by commit, as my flagship project.
+I work where AI meets security. I'm a SOC analyst with a B.Tech in Computer Science and Engineering (AI & Machine Learning) from
+JSS Academy of Technical Education, Noida. My days go into investigating alerts and writing detection rules, and I'm most
+interested in how far AI can be trusted with security work.
 
-🔭 **Currently building:** [FraudGuard](https://github.com/Swayam020/fraudguard) — a phased, from-scratch rebuild of my final-year fraud-detection project, with a hash-verified deterministic data pipeline, architecture decision records, and CI on every push.
+## Projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| **[scan-console](https://github.com/Swayam020/scan-console)** | Network vulnerability scanner that probes nothing without a signed approval, leaves fragile devices alone and matches known vulnerabilities offline | Python · FastAPI · nmap · nuclei |
+| **[wazuh-detection-rules](https://github.com/Swayam020/wazuh-detection-rules)** | Detection rules from a production SIEM, with real, scrubbed events replayed as tests, including the bug that was hiding attacks | Wazuh · Docker · Bash |
+| **[FraudGuard](https://github.com/Swayam020/fraudguard)** · [live demo](https://swayam-fraudguard.streamlit.app) | Fraud detection that treats transactions as a network of accounts and scores new ones through an API | PyTorch Geometric · FastAPI · Streamlit |
+| **[Email spam classifier](https://github.com/Swayam020/Email-Spam-Detection)** · [live demo](https://swayam-spam-classifier.streamlit.app) | Spots spam even when words are disguised, such as `fr3e` and `c.a.s.h` | scikit-learn · Streamlit |
 
-## Featured Projects
+## Writing
 
-| Project | What it is | Stack | Highlights |
-|---|---|---|---|
-| **[FraudGuard](https://github.com/Swayam020/fraudguard)** | Real-time fraud detection API using Graph Attention Networks | Python · PyTorch Geometric · FastAPI · MongoDB · Docker | Rebuild of my final-year project · deterministic pipeline · 14 unit tests · CI |
-| **[AuthCore](https://github.com/Swayam020/authcore)** | Standalone JWT authentication microservice | Java · Spring Boot · Redis · MySQL | Token issuance, refresh & revocation as a drop-in service |
-| **[SentinelAPI](https://github.com/Swayam020/sentinelapi)** | Anomaly Detection as a Service | Python · FastAPI · Isolation Forest · Redis | ML inference behind a clean REST interface |
+- [When a suppression rule hides an attack](https://swayam020.github.io/2026/12/12/suppression-rule-hides-an-attack.html)
+- [The alert that wasn't blocked: a VPN password spray](https://swayam020.github.io/2026/12/12/vpn-password-spray.html)
 
----
+## Tools
 
-## Tech Stack
+- **Security:** Wazuh, detection rules, alert investigation
+- **AI and machine learning:** PyTorch, PyTorch Geometric, scikit-learn, vLLM, Ollama
+- **Programming and systems:** Python, Java, SQL, Bash, Linux, Docker, FastAPI
 
-**Languages**
+## Contact
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-3C2179?style=for-the-badge&logo=pyg&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-**DevOps & Tooling**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## GitHub Stats
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Swayam020&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github">
-  <img alt="Swayam's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Swayam020&show_icons=true&theme=default&hide_border=true&rank_icon=github">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Swayam020&theme=github-dark-blue&hide_border=true">
-  <img alt="Swayam's GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Swayam020&hide_border=true">
-</picture>
-
----
-
-## Connect
-
-- 💼 LinkedIn: [swayam-maheshwari](https://www.linkedin.com/in/swayam-maheshwari-014348329)
-- 📫 Email: [swayammaheshwari02@gmail.com](mailto:swayammaheshwari02@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/swayam-maheshwari-dev/) · [Email](mailto:swayammaheshwari02@gmail.com) · [Blog](https://swayam020.github.io/)
